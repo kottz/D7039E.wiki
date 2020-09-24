@@ -58,7 +58,7 @@ GPIO.cleanup()
 ```
 
 ### Installing ROS Melodic and setting up the workspace
-While ROS Melodic Morenia is not the newest version of ROS it's the latest one supported on the NVIDIA. The newer ROS Noetic Ninjemys targets Ubuntu 20.04. If NVIDIA ever supports Ubuntu 20.04 it can be a good idea to use Ros Noetic Ninjemys or later. 
+While ROS Melodic Morenia is not the newest version of ROS it's the latest one supported on the NVIDIA. The newer ROS Noetic Ninjemys targets Ubuntu 20.04. If NVIDIA ever supports Ubuntu 20.04 it can be a good idea to use ROS Noetic Ninjemys or later. 
 1. Follow the official [instructions](http://wiki.ros.org/melodic/Installation/Ubuntu)
 2. Initialize the catkin workspace. Official instructions can be found [here](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace)
 ```
@@ -110,6 +110,6 @@ GPIO.cleanup()
 ```
 2. Open two new terminal windows. You should have three (3) terminal windows open
 3. In first Terminal start ROS with `$ roscore`
-4. In second terminal window start your test node with `$ rosrun gpio test.py``
+4. In second terminal window start your test node with `$ rosrun gpio test.py`
 5. In the third terminal window run `$ rostopic list`. You should see the topic `/test` listed. You can now run `$ rostopic echo /test`and you should see the value of `x` be published. 
 6. Now you can go back to your first window and stop `roscore` with `Ctrl+C`. Do it in all windows.
