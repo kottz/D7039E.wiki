@@ -3,7 +3,7 @@
 2. (NOT DONE YET) Assemble the box, fan and buttons 
 3. Power up the NVIDIA and configure the system 
 
-## Preparing the NVIDIA
+# Preparing the NVIDIA
 
 ### Removing programs
 1. Open the terminal
