@@ -113,3 +113,13 @@ GPIO.cleanup()
 4. In second terminal window start your test node with `$ rosrun gpio test.py`
 5. In the third terminal window run `$ rostopic list`. You should see the topic `/test` listed. You can now run `$ rostopic echo /test`and you should see the value of `x` be published. 
 6. Now you can go back to your first window and stop `roscore` with `Ctrl+C`. Do it in all windows.
+
+### Upgrading CMake to latest version
+The Computer Vision system requires at least CMake v3.11 to build. However, the Nvidia Jetson Nano Ubuntu repositories only provide v3.10. There are no prebuilt Arm packages provided so the latest version must be built from source. This process can take a few hours to complete.
+```bash
+git clone https://github.com/Kitware/CMake
+cd cmake
+sudo ./bootstrap
+sudo make
+sudo make install
+```
