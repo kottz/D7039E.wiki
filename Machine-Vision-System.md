@@ -26,6 +26,17 @@ Create a `config.toml` in the same folder as the executable with the following c
 [general]
 video_source = "my_video.mp4"
 gui = true
+
+masks = [
+    [
+        [0, 150, 220], [10, 255, 255]
+    ],
+    [
+        [170, 150, 220], [180, 255, 255]
+    ],
+]
+
+goal_rect = [120, 10, 80, 50]
 ```
 
 ## Misc
