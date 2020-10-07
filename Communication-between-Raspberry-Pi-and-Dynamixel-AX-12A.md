@@ -13,11 +13,20 @@ This create a problem since Raspberry Pi or any other microcontroller uses full-
 5. Wires 
 6. Three state buffer [741ls241](https://www.ti.com/lit/ds/symlink/sn74ls241.pdf)
 
-# Setup
-Wire everything up [How to wire]
-
-
-
+# Setup hardware
+Wire everything up: [How to wire](https://github.com/kottz/D7039E/blob/Robot-Arm/curcuit.jpg)
+# Setup Raspberry Pi
+First we need to disable bluetooth communication and then enable UART communication. 
+Access the config.txt file on your Raspberry Pi in the boot folder and edit.
+```
+$ sudo nano config.txt
+```
+Add the following commands in your config.txt file
+```
+$ dtoverlay = pi3-disable-bt #disable bluetooth
+$ enable_uart = 1 #enable uart
+``` 
+#
 ### Removing programs
 1. Open the terminal
 2. Start by removing all unnecessary programs by going to Applications > Installed. Or you can use the Terminal
