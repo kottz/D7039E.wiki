@@ -43,6 +43,6 @@ The `masks` array contains HSV ranges that will be bitwise OR:ed together.
 
 When the center of a detected QR code is inside `goal_rect` the current line track will finish and the system will await new instructions.
 
-Use "camera" as video source to capture with the default camera device.
+Set the video source to "camera" to use the default camera device as input.
 ## Misc
 Current `dur` printout is the frame process time in microseconds. Run with `gui=false` to get a more accurate end result benchmark.
