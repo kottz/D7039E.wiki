@@ -36,8 +36,11 @@ masks = [
     ],
 ]
 
+#(top left x, top left y, width, height)
 goal_rect = [120, 10, 80, 50]
 ```
+The `masks` array contains HSV ranges that will be bitwise OR:ed together.
+When the center of a detected QR code is inside `goal_rect` the current line track will finish and the system will await new instructions.
 
 ## Misc
 Current `dur` printout is the frame process time in microseconds. Run with `gui=false` to get a more accurate end result benchmark.
