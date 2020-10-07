@@ -40,6 +40,7 @@ masks = [
 goal_rect = [120, 10, 80, 50]
 ```
 The `masks` array contains HSV ranges that will be bitwise OR:ed together.
+
 When the center of a detected QR code is inside `goal_rect` the current line track will finish and the system will await new instructions.
 
 ## Misc
