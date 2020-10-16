@@ -114,6 +114,16 @@ GPIO.cleanup()
 5. In the third terminal window run `$ rostopic list`. You should see the topic `/test` listed. You can now run `$ rostopic echo /test`and you should see the value of `x` be published. 
 6. Now you can go back to your first window and stop `roscore` with `Ctrl+C`. Do it in all windows.
 
+### Subscriber example
+http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29
+
+### Publishing a topic using ROSTOPIC
+If you have a Subscriber subscribing to a topic named __chatter__ you can publish a topic from the Terminal using the command
+```rostopic pub /chatter std_msgs/Int32 10 -r 10```
+This will publish a message to the topic /chatter with a frequency of 10Hz
+
+
+
 ### Upgrading CMake to latest version
 The Computer Vision system requires at least CMake v3.11 to build. However, the Nvidia Jetson Nano Ubuntu repositories only provide v3.10. There are no prebuilt Arm packages provided so the latest version must be built from source. This process can take a few hours to complete.
 ```bash
