@@ -10,3 +10,6 @@ sudo apt install gstreamer1.0-tools gstreamer1.0-plugins-good gstreamer1.0-plugi
 ```
 
 [rpi settings source](https://raspberrypi.stackexchange.com/a/107577)
+
+Gonna try this setup on the Nvidia next time
+https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_Quickstart.html#jetson-setup
